@@ -1,6 +1,6 @@
 {
   "name": "hashira",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "private": false,
   "description": "Personal AI project rules for building consistent Svelte/SvelteKit projects (Hashira / 柱).",
   "license": "MIT",
