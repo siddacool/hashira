@@ -1,0 +1,25 @@
+{
+  "name": "hashira",
+  "version": "0.0.1",
+  "private": false,
+  "description": "Personal AI project rules for building consistent Svelte/SvelteKit projects (Hashira / 柱).",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "AGENTS.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {},
+  "keywords": [
+    "ai",
+    "rules",
+    "svelte",
+    "sveltekit",
+    "guidelines",
+    "hashira"
+  ],
+  "devDependencies": {
+    "@changesets/cli": "^3.1.0"
+  }
+}
