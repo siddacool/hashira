@@ -14,9 +14,30 @@ Hashira exists to set those expectations up front:
 - **Reliable quality** — TypeScript, SCSS, tests, docs, and clear definition of done
 - **Less guesswork for AI** — explicit rules instead of vague preferences
 
-## What’s Inside
+## Install as AI Skills
 
-- [`AGENTS.md`](./AGENTS.md) — the actual AI-facing rulebook (canonical source)
+Install with the [skills](https://skills.sh/) CLI:
+
+```bash
+# npm
+npx skills add siddacool/hashira --skill hashira
+npx skills add siddacool/hashira --skill hashira-svelte
+
+# pnpm
+pnpm dlx skills add siddacool/hashira --skill hashira
+pnpm dlx skills add siddacool/hashira --skill hashira-svelte
+```
+
+- `hashira` = base rules (apply everywhere)
+- `hashira-svelte` = Svelte/SvelteKit rules (use with `hashira`)
+
+This installs the skills into your project (e.g. `.agents/skills/hashira/`) so compatible AI agents can follow them.
+
+## Canonical Rules
+
+- Base skill: [`skills/hashira/SKILL.md`](./skills/hashira/SKILL.md)
+- Svelte skill: [`skills/hashira-svelte/SKILL.md`](./skills/hashira-svelte/SKILL.md)
+- Agent pointer: [`AGENTS.md`](./AGENTS.md)
 
 ## Scope
 
@@ -24,4 +45,4 @@ Primarily designed for **SvelteKit + TypeScript** projects, but the principles c
 
 ---
 
-> This README is for humans. AI agents should follow [`AGENTS.md`](./AGENTS.md).
+> This README is for humans. AI agents should use the installed Hashira skill or follow [`skills/hashira/SKILL.md`](./skills/hashira/SKILL.md).

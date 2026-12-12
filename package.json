@@ -1,6 +1,6 @@
 {
   "name": "hashira",
-  "version": "0.0.2",
+  "version": "0.1.0",
   "private": false,
   "description": "Personal AI project rules for building consistent Svelte/SvelteKit projects (Hashira / 柱).",
   "license": "MIT",
@@ -8,8 +8,13 @@
   "files": [
     "AGENTS.md",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "skills"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/siddacool/hashira.git"
+  },
   "scripts": {},
   "keywords": [
     "ai",
